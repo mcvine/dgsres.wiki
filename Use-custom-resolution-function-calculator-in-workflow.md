@@ -4,3 +4,7 @@ To do that, the main thing is to set a custom resolution model to a slice:
 
 `sl.resolution_model = my_resolution_model`
 
+The signature required for `my_resolution_model` is
+
+* `model_atqE = my_resolution_model.getModel(q,E)` returns an object that represents the PSF at the point (q,E)
+* `model_atqE.ongrid(dqgrid, dEgrid)` returns a matrix of PSF defined on the given q,E displacement grid
